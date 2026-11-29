@@ -8,7 +8,7 @@ import { MagicTokenRecord } from '../../src/magic-token';
 describe('Atomic magic token consumption', () => {
 	const principal: Principal = {
 		id: '7', login: 'user@example.com', type: 'user', name: 'User',
-		create_timestamp: new Date(),
+		created_at: new Date(),
 	};
 	let auth: MagicTokenAuthentication;
 	let token: string;
