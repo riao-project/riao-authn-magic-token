@@ -24,7 +24,7 @@ describe('Magic token authentication contract', () => {
 	let token: string;
 	const principal: Principal = {
 		id: '7', login: 'user@example.com', type: 'user', name: 'User',
-		create_timestamp: new Date(),
+		created_at: new Date(),
 	};
 
 	beforeEach(async () => {
